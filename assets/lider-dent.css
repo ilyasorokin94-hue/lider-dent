@@ -402,3 +402,7 @@ html.au-loading .au-vp{opacity:0;pointer-events:none}
 .ctum .place__map--live.is-live .place__unlock{display:none}
 /* ловушка для ботов в формах: поле вне экрана, не для людей */
 .hp-field{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+/* кадр «Клиника» на компьютере: лица в верхней трети, затемнение только под текстом (правка Ильи 26.11, головы не режем) */
+@media (min-width:761px){
+.tour__frame:after{background:linear-gradient(180deg,#15171c00 48%,#15171c73 66%,#15171cd9),linear-gradient(90deg,#15171c66,#15171c00 55%)}
+}

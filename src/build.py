@@ -290,7 +290,7 @@ def pfig(p, alt, r, par=False):
 M = P['mobile']
 TOUR = f'''<section class="tour on-dark" id="clinic" aria-labelledby="tr-title">
   <div class="tour__pin">
-    <div class="tour__frame">{img(P['frame'][0], P['frame'][1], style="object-position:50% 50%")}</div>
+    <div class="tour__frame">{img(P['frame'][0], P['frame'][1], style="object-position:50% 22%")}</div>
     <div class="tour__title wrap"><span class="label label--light">Клиника</span><h2 id="tr-title" data-split>{' '.join(TOUR_T)}</h2><p>{TOUR_P}</p><a class="btn btn--light" href="#contacts">Два адреса на карте</a></div>
   </div>
   <p class="tour__lead wrap">{TOUR_P}</p>

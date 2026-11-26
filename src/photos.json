@@ -1,7 +1,7 @@
 {
  "frame": [
-  "images/real/komanda-v-kabinete.webp",
-  "Команда «Лидер Дент» в лечебном кабинете"
+  "images/real/komanda-koridor.webp",
+  "Команда «Лидер Дент» в коридоре клиники"
  ],
  "CL": [
   [
@@ -36,6 +36,11 @@
   ]
  ],
  "CL2": [
+  [
+   "images/real/komanda-v-kabinete.webp",
+   "Команда «Лидер Дент» в лечебном кабинете",
+   ""
+  ],
   [
    "images/real/fasad-tolstogo.webp",
    "Клиника на Л. Толстого, 121Б",
